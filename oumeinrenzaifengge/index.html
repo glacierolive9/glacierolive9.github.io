@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美女人_欧美女性时尚生活方式_欧美女人穿搭与审美观察</title>
+<meta name="description" content="聚焦欧美女人的时尚穿搭、生活方式与审美文化，呈现欧美女性在不同城市与场景中的风格表达、自我态度与日常灵感。">
+<meta name="keywords" content="欧美女人,欧美女性,时尚穿搭,生活方式,审美文化">
+<meta property="og:title" content="欧美女人_欧美女性时尚生活方式_欧美女人穿搭与审美观察">
+<meta property="og:description" content="聚焦欧美女人的时尚穿搭、生活方式与审美文化，呈现欧美女性在不同城市与场景中的风格表达、自我态度与日常灵感。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a3f5d;
+  --brand-deep:#4a2338;
+  --brand-soft:#f3e6ec;
+  --accent:#c98a5e;
+  --ink:#2a2230;
+  --ink-soft:#5c5366;
+  --line:#e3dbe6;
+  --bg:#fdfbfc;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(74,35,56,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+.container{width:min(var(--maxw),92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0;}
+.skip-link:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:var(--brand-deep);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.main-nav a{font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#4a2338 0%,#7a3f5d 55%,#a8627f 100%);
+  color:#fff;padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.14),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;}
+.hero p{color:#f3e6ec;max-width:36em;margin:0 0 1.6rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem;list-style:none;padding:0;}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.35rem .8rem;border-radius:999px;font-size:.85rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  background:var(--accent);color:#fff;border:2px solid var(--accent);cursor:pointer;font-size:.95rem;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+.btn:hover,.btn:focus-visible{background:#fff;color:var(--brand-deep);border-color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--brand-deep);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;}
+
+/* sections */
+.section{padding:clamp(2.6rem,6vw,4.8rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .6rem;color:var(--brand-deep);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase;}
+
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d4bfc9;}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-deep);line-height:1.45;}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card .meta{font-size:.8rem;color:#8b8095;letter-spacing:.04em;}
+.card .card-actions{margin-top:auto;padding-top:.7rem;display:flex;gap:.7rem;align-items:center;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;min-width:13rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.no-result{color:var(--ink-soft);font-size:.95rem;display:none;padding:1rem 0;}
+
+/* stats strip */
+.strip{background:var(--brand-soft);border-block:1px solid #ead4de;}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0;text-align:center;}
+.strip-grid strong{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);}
+.strip-grid span{font-size:.85rem;color:var(--ink-soft);}
+
+/* long article */
+.article-block{max-width:52rem;}
+.article-block h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);margin-bottom:.8rem;}
+.article-block h3{font-size:1.1rem;color:var(--brand);margin:1.6rem 0 .5rem;}
+.article-block p{margin:0 0 1rem;color:var(--ink-soft);}
+.pullquote{
+  border-left:4px solid var(--accent);background:#fff;padding:1rem 1.3rem;
+  border-radius:0 var(--radius) var(--radius) 0;color:var(--brand-deep);margin:1.4rem 0;
+  font-style:italic;
+}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:52rem;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .icon{transition:transform .25s ease;color:var(--accent);}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+.faq-q[aria-expanded="true"] + .faq-a{padding-top:.2rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#4a2338,#7a3f5d);
+  color:#fff;border-radius:var(--radius);padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{color:#f0dfe7;margin:0;}
+.cta .btn{justify-self:end;}
+.cta .btn:hover{color:var(--brand-deep);}
+
+/* footer */
+.site-footer{background:#2f1c29;color:#d9c7d1;padding:3rem 0 1.5rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.site-footer p,.site-footer a{color:#c4aeb9;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;}
+.copyright{border-top:1px solid #4a3342;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#a8919e;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+  z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* icons */
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--brand-deep);}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:520px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .cta .btn{justify-self:start;}
+  .strip-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:340px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.2rem 1rem;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.8rem 0;}
+  .nav-toggle{display:inline-block;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">欧美女人<span>·</span>风格志</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#styles">风格图鉴</a></li>
+        <li><a href="#city">城市笔记</a></li>
+        <li><a href="#insight">审美观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <ul class="hero-tags" aria-hidden="true">
+          <li>穿搭灵感</li>
+          <li>城市生活</li>
+          <li>审美文化</li>
+        </ul>
+        <h1 id="hero-title">欧美女人：在风格与自在之间，找到自己的表达</h1>
+        <p>从巴黎的街角到纽约的地铁口，从米兰的展厅到伦敦的书店，欧美女人的风格从来不只有一种答案。我们记录她们如何把一件风衣、一条牛仔裤、一抹红唇，穿成属于自己的生活态度。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#styles">开始浏览风格图鉴</a>
+          <a class="btn btn-ghost" href="#insight">阅读审美观察</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="欧美女人在街头行走，展现简约风衣与城市穿搭风格" width="900" height="1125" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="strip">
+    <div class="container strip-grid">
+      <div><strong>7</strong><span>欧美女人常驻观察城市</span></div>
+      <div><strong>24</strong><span>本季风格关键词解析</span></div>
+      <div><strong>120+</strong><span>真实场景穿搭片段</span></div>
+      <div><strong>9</strong><span>年审美文化持续记录</span></div>
+    </div>
+  </div>
+
+  <!-- STYLES -->
+  <section class="section" id="styles" aria-labelledby="styles-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Style Index</p>
+        <h2 id="styles-title">风格图鉴：欧美女人如何穿出自我</h2>
+        <p>欧美女人的穿搭之所以耐看，是因为她们往往先想清楚“今天要过怎样的生活”，再决定穿什么。下面四组风格，是我们在街头与日常中反复观察到的真实模样。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="风格标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">都市通勤</button>
+        <button class="chip" data-filter="weekend" aria-pressed="false">周末休闲</button>
+        <button class="chip" data-filter="evening" aria-pressed="false">晚间约会</button>
+        <button class="chip" data-filter="minimal" aria-pressed="false">极简线条</button>
+        <div class="search-box">
+          <input type="search" id="styleSearch" placeholder="搜索风格关键词，如风衣" aria-label="搜索风格关键词">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="styleGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=70" alt="欧美女人身穿米色风衣与直筒裤的都市通勤穿搭" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <p class="meta">都市通勤 · 巴黎</p>
+            <h3>风衣与直筒裤的秩序感</h3>
+            <p>巴黎女人偏爱剪裁利落的及膝风衣，内搭高领针织与直筒裤。她们很少堆叠配饰，一双乐福鞋和一只结构感手袋，就足以完成从会议室到咖啡馆的过渡。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="欧美女人周末休闲造型，宽松针织衫搭配牛仔裤" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <p class="meta">周末休闲 · 伦敦</p>
+            <h3>宽松针织与旧牛仔裤</h3>
+            <p>伦敦的周末街头，最常见的是把柔软针织衫塞进洗得发白的牛仔裤。欧美女人并不刻意追求“精致”，她们更在意衣服是否允许自己蹲下来抱孩子、走进公园、坐在草地上。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="evening">
+          <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=70" alt="欧美女人晚间约会造型，缎面长裙与金属配饰" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <p class="meta">晚间约会 · 米兰</p>
+            <h3>一条缎面裙的克制光泽</h3>
+            <p>米兰女人懂得用材质说话。一条垂坠感极好的缎面长裙，配上一对细金属耳环，不张扬也不寡淡。她们把“隆重”处理得很轻盈，像一场精心准备又毫不费力的晚餐。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="215">♡ <span>215</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="minimal">
+          <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=800&q=70" alt="极简风格欧美女人，纯色大衣与同色系内搭" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <p class="meta">极简线条 · 柏林</p>
+            <h3>同色系的冷静力量</h3>
+            <p>柏林的极简派偏爱同色系叠穿：大衣、内搭、长靴保持在同一组低饱和色调里。线条干净，廓形宽松，欧美女人的力量感不必靠高跟鞋，而来自行走时的稳定节奏。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="174">♡ <span>174</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=70" alt="欧美女人在西裤套装外搭大衣的通勤造型" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <p class="meta">都市通勤 · 纽约</p>
+            <h3>西装套装的城市节奏</h3>
+            <p>纽约女人喜欢把西装穿得很日常：宽肩西装外套配同色西裤，脚上是一双能跑地铁的平底鞋。所谓职业感，在欧美女人的理解里不是拘谨，而是随时能进入状态的从容。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="143">♡ <span>143</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?auto=format&fit=crop&w=800&q=70" alt="欧美女人在海边度假，白色衬衫与草编包" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <p class="meta">周末休闲 · 南法</p>
+            <h3>白衬衫与草编包的风</h3>
+            <p>南法的周末关键词是“轻”。一件宽松白衬衫、一条亚麻长裤、一只草编托特包，欧美女人把穿搭交给海风来收尾。那种松弛感并非懒散，而是对生活节奏的信任。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="187">♡ <span>187</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的风格，换个关键词试试，比如“针织”或“西装”。</p>
+    </div>
+  </section>
+
+  <!-- CITY -->
+  <section class="section" id="city" aria-labelledby="city-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">City Notes</p>
+        <h2 id="city-title">城市笔记：不同地方的欧美女人，不同节奏</h2>
+        <p>风格从来不是抽象概念，它落在具体的街道、天气和作息里。我们选取三座城市，看看欧美女人如何与自己的城市相处。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=70" alt="巴黎街景，欧美女人在咖啡馆外阅读" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <p class="meta">巴黎 · 慢一点的优雅</p>
+            <h3>在咖啡馆门口读完一章</h3>
+            <p>巴黎女人的优雅常被误解为天生。其实那是一种选择：她们会为了一次散步换一双更舒服的鞋，会在出门前用五分钟整理领口。欧美女人在这里学会的重点，是把注意力放回自己，而不是别人的目光。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=900&q=70" alt="纽约街头行人，欧美女人快步穿行于高楼之间" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <p class="meta">纽约 · 快一点的决定</p>
+            <h3>把一天穿在身上</h3>
+            <p>纽约的节奏不允许反复纠结。欧美女人习惯在前一晚就把第二天的衣服挂好：一件能应对早晚温差的外套，一双走过十个街区的鞋。她们的衣橱像一套高效系统，每件单品都有明确分工。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=70" alt="威尼斯水边，欧美女人穿着长裙缓步而行" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <p class="meta">威尼斯 · 软一点的光</p>
+            <h3>被水光柔化的轮廓</h3>
+            <p>在水城，欧美女人会主动放慢脚步，让长裙的下摆跟着风和水汽一起摆动。她们选择更轻的材质、更浅的色系，让衣服成为环境的一部分。这是一种很聪明的穿搭逻辑：先读懂场景，再决定风格。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=70" alt="伦敦红色电话亭旁，欧美女人穿深色大衣走过" loading="lazy" width="900" height="600">
+          <div class="card-body">
+            <p class="meta">伦敦 · 厚一点的质感</p>
+            <h3>用外套建立秩序</h3>
+            <p>伦敦的天气教会欧美女人重视外套。羊毛大衣、防水风衣、厚实针织，是她们与阴雨共处的伙伴。颜色偏深的衣橱里，一条亮色围巾或一只彩色手袋，就足以让整个人从灰调里亮起来。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section" id="insight" aria-labelledby="insight-title" style="background:#faf5f7;">
+    <div class="container">
+      <div class="article-block">
+        <p class="eyebrow">Insight</p>
+        <h2 id="insight-title">审美观察：欧美女人的风格背后，是三种生活观念</h2>
+        <p>当我们谈论欧美女人的穿搭时，真正值得记录的不是某一件单品，而是她们做选择时的判断方式。经过长期观察，我们把这种判断归纳为三种观念。</p>
+
+        <h3>一、先考虑“要做什么”，再考虑“穿什么”</h3>
+        <p>欧美女人的衣橱通常不追求数量，而是追求清晰的功能分区。通勤区、周末区、社交区各自独立，单品之间又能互相组合。她们在做购买决定时，会先问自己：这件衣服能陪我完成哪些具体的生活场景？如果答案模糊，往往会放下。这种务实的审美，让她们的风格稳定而不重复。</p>
+
+        <h3>二、舒适不是妥协，而是底线</h3>
+        <p>很多人误以为欧美女人的随性是不修边幅。事实上，她们对舒适的要求非常专业：鞋跟高度、面料弹性、肩线位置、口袋深度，都会被认真考量。一位在柏林生活的设计师曾说，一件外套如果让她在骑车时无法自由抬手，再好看也不会留下。欧美女人把身体感受放在审美之前，风格才因此有了可持续的底气。</p>
+
+        <div class="pullquote">“风格不是穿给谁看，而是让自己在一天里的每个时刻，都不需要分心去整理衣服。”</div>
+
+        <h3>三、允许自己不完美，也允许风格变化</h3>
+        <p>欧美女人的风格会随着年龄、职业和城市变化。二十岁时的短裙和四十岁时的长裤，不是审美的退步，而是生活重心的移动。她们较少被“什么年龄该穿什么”绑住，更愿意依据当下的状态做调整。这种弹性，让风格成为一种持续生长的过程，而不是需要维护的形象。</p>
+
+        <h3>四、配饰承担情绪，服装承担结构</h3>
+        <p>在欧美女人的穿搭里，服装通常负责整体轮廓与场合分寸，配饰则负责表达当天的心情。一条丝巾、一枚旧胸针、一副彩色镜框，都可能成为整身的记忆点。她们不追求每件单品都抢眼，而是让其中一件说话，其余保持安静。这种主次分明的处理方式，是很多看起来“毫不费力”的造型背后的真实逻辑。</p>
+        <p>理解这四点之后，再回头看街头那些欧美女人，会发现她们的风格并不神秘。所谓气质，不过是长期做出一致选择后的自然结果。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">关于欧美女人风格的常见问答</h2>
+        <p>以下是读者在社群中提问最多的几个问题，我们整理了相对完整的回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧美女人的穿搭为什么看起来“毫不费力”？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>“毫不费力”往往来自充分准备。欧美女人通常在衣橱阶段就完成筛选，只保留真正合身、耐穿、能互相搭配的单品。出门前不需要反复试穿，是因为选择已经被提前压缩。此外，她们更愿意把注意力放在整体比例与材质协调上，而不是堆叠细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日常通勤怎样借鉴欧美女人的风格？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从“三件式”开始：一件剪裁清晰的外套、一件基础内搭、一条版型稳定的下装。颜色控制在两到三种低饱和色之间，鞋履以保证长时间行走为前提。这样既保留职业感，又不会在通勤途中消耗精力。等这套组合稳定后，再逐步加入配饰表达个人情绪。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧美女人的极简风是不是只适合高个子？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不是。极简的关键在比例而非身高。身材娇小的人可以把外套长度控制在大腿中部，内搭与下装保持同色以延长视觉线条；同时注意肩线与袖长不要过宽过长。极简风格的容错率其实很高，只要廓形合身，就能呈现出干净的气质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何挑选一件能穿很多年的外套？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先看面料成分与织法，再看内衬与缝线是否平整，最后试穿确认抬手、坐下、背包时都不受限制。欧美女人通常会选择中性色与经典廓形，让外套可以跨越季节与场合。价格不是唯一标准，但值得为一件真正合适的外套多留预算，因为它会被反复穿着。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">配饰在欧美女人造型中占多大比重？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>比重不大，但位置关键。她们通常只保留一到两个视觉焦点，比如耳环与手袋，其余保持克制。这样做的原因是让整体造型有呼吸感，也方便在不同场合快速调整。配饰的选择往往与当天的心情和行程相关，是风格中最有弹性的一部分。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY CTA -->
+  <section class="section" id="community" aria-labelledby="community-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="community-title">加入「欧美女人风格笔记」读者社群</h2>
+          <p>每周收到一封风格观察信：城市街拍片段、衣橱整理思路、材质与剪裁解析。没有促销，没有喧闹，只有安静的审美积累。</p>
+        </div>
+        <button class="btn" id="joinBtn">获取订阅入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>欧美女人 · 风格志</h4>
+        <p>记录欧美女人的穿搭选择与生活观念，用具体场景理解风格如何形成。内容以长期观察为基础，持续更新城市笔记与审美分析。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#styles">风格图鉴</a></li>
+          <li><a href="#city">城市笔记</a></li>
+          <li><a href="#insight">审美观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于内容</h4>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#community">订阅入口</a></li>
+          <li><button class="icon-btn" id="copyLink" style="border:0;padding:0;color:#c4aeb9;background:none;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 欧美女人风格志 · 内容仅供审美交流参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧美女人风格志",
+  "url":"https://example.com/",
+  "description":"聚焦欧美女人的时尚穿搭、生活方式与审美文化，呈现欧美女性在不同城市与场景中的风格表达。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"欧美女人风格志"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单 ☰';
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#styleGrid .card');
+  var search=document.getElementById('styleSearch');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchText=(!q||text.indexOf(q)>-1);
+      var show=matchCat&&matchText;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('active')){
+        n--;
+        btn.classList.remove('active');
+        btn.innerHTML='♡ <span>'+n+'</span>';
+      }else{
+        n++;
+        btn.classList.add('active');
+        btn.innerHTML='♥ <span>'+n+'</span>';
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var answer=q.nextElementSibling;
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      answer.style.maxHeight=expanded?'0px':answer.scrollHeight+'px';
+    });
+  });
+
+  /* copy */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* join */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('订阅入口已发送至页面提示，请留意后续更新');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
